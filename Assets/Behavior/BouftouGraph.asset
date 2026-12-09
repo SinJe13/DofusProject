@@ -72,8 +72,8 @@ MonoBehaviour:
           rid: 8395766555538096334
         BlackboardGroupReferences: []
         Root:
-          rid: 8395766555538096558
-        m_VersionTimestamp: 639324374381584879
+          rid: 8395766555538096584
+        m_VersionTimestamp: 639324516695198491
     - rid: 8395766555538096334
       type: {class: BlackboardReference, ns: Unity.Behavior, asm: Unity.Behavior}
       data:
@@ -102,7 +102,47 @@ MonoBehaviour:
           m_Value1: 4626143575276275407
         Name: PatrolPoints
         m_Value: []
-    - rid: 8395766555538096558
+    - rid: 8395766555538096575
+      type: {class: 'BlackboardVariable`1[[System.Single, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 0
+          m_Value1: 0
+        Name: 
+        m_Value: 3
+    - rid: 8395766555538096576
+      type: {class: 'BlackboardVariable`1[[System.Single, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 0
+          m_Value1: 0
+        Name: 
+        m_Value: 3
+    - rid: 8395766555538096577
+      type: {class: 'BlackboardVariable`1[[System.Single, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 0
+          m_Value1: 0
+        Name: 
+        m_Value: 0.2
+    - rid: 8395766555538096578
+      type: {class: 'BlackboardVariable`1[[System.String, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 0
+          m_Value1: 0
+        Name: 
+        m_Value: SpeedMagnitude
+    - rid: 8395766555538096579
+      type: {class: 'BlackboardVariable`1[[System.Boolean, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 0
+          m_Value1: 0
+        Name: 
+        m_Value: 0
+    - rid: 8395766555538096584
       type: {class: Start, ns: Unity.Behavior, asm: Unity.Behavior}
       data:
         ID:
@@ -113,10 +153,10 @@ MonoBehaviour:
         m_Parent:
           rid: -2
         m_Child:
-          rid: 8395766555538096559
+          rid: 8395766555538096585
         Repeat: 1
         AllowMultipleRepeatsPerTick: 0
-    - rid: 8395766555538096559
+    - rid: 8395766555538096585
       type: {class: RandomComposite, ns: Unity.Behavior, asm: Unity.Behavior}
       data:
         ID:
@@ -125,25 +165,11 @@ MonoBehaviour:
         Graph:
           rid: 8395766555538096333
         m_Parent:
-          rid: 8395766555538096558
+          rid: 8395766555538096584
         m_Children:
-        - rid: 8395766555538096560
+        - rid: 8395766555538096586
         m_RegisteredObservers: []
-    - rid: 8395766555538096560
-      type: {class: SequenceComposite, ns: Unity.Behavior, asm: Unity.Behavior}
-      data:
-        ID:
-          m_Value0: 10294738032014097314
-          m_Value1: 6973941040007234502
-        Graph:
-          rid: 8395766555538096333
-        m_Parent:
-          rid: 8395766555538096559
-        m_Children:
-        - rid: 8395766555538096561
-        - rid: 8395766555538096562
-        m_RegisteredObservers: []
-    - rid: 8395766555538096561
+    - rid: 8395766555538096586
       type: {class: PatrolAction, ns: Unity.Behavior, asm: Unity.Behavior}
       data:
         ID:
@@ -152,81 +178,21 @@ MonoBehaviour:
         Graph:
           rid: 8395766555538096333
         m_Parent:
-          rid: 8395766555538096560
+          rid: 8395766555538096585
         Agent:
           rid: 8395766555538096389
         Waypoints:
           rid: 8395766555538096390
         Speed:
-          rid: 8395766555538096563
+          rid: 8395766555538096575
         WaypointWaitTime:
-          rid: 8395766555538096564
+          rid: 8395766555538096576
         DistanceThreshold:
-          rid: 8395766555538096565
+          rid: 8395766555538096577
         AnimatorSpeedParam:
-          rid: 8395766555538096566
+          rid: 8395766555538096578
         PreserveLatestPatrolPoint:
-          rid: 8395766555538096567
-    - rid: 8395766555538096562
-      type: {class: WaitAction, ns: Unity.Behavior, asm: Unity.Behavior}
-      data:
-        ID:
-          m_Value0: 11339572192222019651
-          m_Value1: 11218949911772595219
-        Graph:
-          rid: 8395766555538096333
-        m_Parent:
-          rid: 8395766555538096560
-        SecondsToWait:
-          rid: 8395766555538096568
-    - rid: 8395766555538096563
-      type: {class: 'BlackboardVariable`1[[System.Single, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
-      data:
-        GUID:
-          m_Value0: 0
-          m_Value1: 0
-        Name: 
-        m_Value: 3
-    - rid: 8395766555538096564
-      type: {class: 'BlackboardVariable`1[[System.Single, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
-      data:
-        GUID:
-          m_Value0: 0
-          m_Value1: 0
-        Name: 
-        m_Value: 3
-    - rid: 8395766555538096565
-      type: {class: 'BlackboardVariable`1[[System.Single, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
-      data:
-        GUID:
-          m_Value0: 0
-          m_Value1: 0
-        Name: 
-        m_Value: 0.2
-    - rid: 8395766555538096566
-      type: {class: 'BlackboardVariable`1[[System.String, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
-      data:
-        GUID:
-          m_Value0: 0
-          m_Value1: 0
-        Name: 
-        m_Value: SpeedMagnitude
-    - rid: 8395766555538096567
-      type: {class: 'BlackboardVariable`1[[System.Boolean, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
-      data:
-        GUID:
-          m_Value0: 0
-          m_Value1: 0
-        Name: 
-        m_Value: 0
-    - rid: 8395766555538096568
-      type: {class: 'BlackboardVariable`1[[System.Single, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
-      data:
-        GUID:
-          m_Value0: 0
-          m_Value1: 0
-        Name: 
-        m_Value: 3
+          rid: 8395766555538096579
 --- !u!114 &11400000
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -244,11 +210,8 @@ MonoBehaviour:
   m_Nodes:
   - rid: 8395766555538096338
   - rid: 8395766555538096342
-  - rid: 8395766555538096391
   - rid: 8395766555538096415
-  - rid: 8395766555538096442
-  - rid: 8395766555538096459
-  m_VersionTimestamp: 639324374381584879
+  m_VersionTimestamp: 639324516695198491
   m_SerializedVersion: 3
   m_DebugInfo: {fileID: 9192818135215843656}
   m_RuntimeGraph: {fileID: -6822497088335362681}
@@ -312,21 +275,6 @@ MonoBehaviour:
     - Name: PreserveLatestPatrolPoint
       Type:
         m_SerializableType: System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral,
-          PublicKeyToken=b77a5c561934e089
-      Tooltip: 
-    NamedChildren: []
-    IsPlaceholder: 0
-  - Name: Wait (Seconds)
-    Story: Wait for [SecondsToWait] seconds
-    RuntimeTypeString: Unity.Behavior.WaitAction, Unity.Behavior, Version=0.0.0.0,
-      Culture=neutral, PublicKeyToken=null
-    RuntimeTypeID:
-      m_Value0: 7729581452106168333
-      m_Value1: 8820302366443624372
-    Variables:
-    - Name: SecondsToWait
-      Type:
-        m_SerializableType: System.Single, mscorlib, Version=4.0.0.0, Culture=neutral,
           PublicKeyToken=b77a5c561934e089
       Tooltip: 
     NamedChildren: []
@@ -428,8 +376,7 @@ MonoBehaviour:
         m_IsFloating: 0
         m_NodeModel:
           rid: 8395766555538096342
-        m_Connections:
-        - rid: 8395766555538096392
+        m_Connections: []
     - rid: 8395766555538096345
       type: {class: BehaviorGraphNodeModel/FieldModel, ns: Unity.Behavior, asm: Unity.Behavior.Authoring}
       data:
@@ -584,63 +531,6 @@ MonoBehaviour:
         IsExposed: 1
         m_IsShared: 0
         m_Value: []
-    - rid: 8395766555538096391
-      type: {class: ActionNodeModel, ns: Unity.Behavior, asm: Unity.Behavior.Authoring}
-      data:
-        Position: {x: 1, y: 281}
-        ID:
-          m_Value0: 11339572192222019651
-          m_Value1: 11218949911772595219
-        Parents: []
-        PortModels:
-        - rid: 8395766555538096392
-        - rid: 8395766555538096393
-        NodeType:
-          m_SerializableType: Unity.Behavior.WaitAction, Unity.Behavior, Version=0.0.0.0,
-            Culture=neutral, PublicKeyToken=null
-        NodeTypeID:
-          m_Value0: 7729581452106168333
-          m_Value1: 8820302366443624372
-        m_FieldValues:
-        - rid: 8395766555538096394
-    - rid: 8395766555538096392
-      type: {class: PortModel, ns: Unity.Behavior.GraphFramework, asm: Unity.Behavior.GraphFramework}
-      data:
-        m_Name: InputPort
-        m_PortDataFlowType: 0
-        m_IsFloating: 0
-        m_NodeModel:
-          rid: 8395766555538096391
-        m_Connections:
-        - rid: 8395766555538096344
-    - rid: 8395766555538096393
-      type: {class: PortModel, ns: Unity.Behavior.GraphFramework, asm: Unity.Behavior.GraphFramework}
-      data:
-        m_Name: OutputPort
-        m_PortDataFlowType: 1
-        m_IsFloating: 0
-        m_NodeModel:
-          rid: 8395766555538096391
-        m_Connections: []
-    - rid: 8395766555538096394
-      type: {class: BehaviorGraphNodeModel/FieldModel, ns: Unity.Behavior, asm: Unity.Behavior.Authoring}
-      data:
-        FieldName: SecondsToWait
-        Type:
-          m_SerializableType: System.Single, mscorlib, Version=4.0.0.0, Culture=neutral,
-            PublicKeyToken=b77a5c561934e089
-        LocalValue:
-          rid: 8395766555538096395
-        LinkedVariable:
-          rid: -2
-    - rid: 8395766555538096395
-      type: {class: 'BlackboardVariable`1[[System.Single, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
-      data:
-        GUID:
-          m_Value0: 0
-          m_Value1: 0
-        Name: 
-        m_Value: 3
     - rid: 8395766555538096415
       type: {class: CompositeNodeModel, ns: Unity.Behavior, asm: Unity.Behavior.Authoring}
       data:
@@ -679,118 +569,6 @@ MonoBehaviour:
           rid: 8395766555538096415
         m_Connections:
         - rid: 8395766555538096343
-    - rid: 8395766555538096442
-      type: {class: ActionNodeModel, ns: Unity.Behavior, asm: Unity.Behavior.Authoring}
-      data:
-        Position: {x: 219, y: 191}
-        ID:
-          m_Value0: 15650285880438377772
-          m_Value1: 11779399326778850483
-        Parents: []
-        PortModels:
-        - rid: 8395766555538096443
-        - rid: 8395766555538096444
-        NodeType:
-          m_SerializableType: Unity.Behavior.WaitAction, Unity.Behavior, Version=0.0.0.0,
-            Culture=neutral, PublicKeyToken=null
-        NodeTypeID:
-          m_Value0: 7729581452106168333
-          m_Value1: 8820302366443624372
-        m_FieldValues:
-        - rid: 8395766555538096445
-    - rid: 8395766555538096443
-      type: {class: PortModel, ns: Unity.Behavior.GraphFramework, asm: Unity.Behavior.GraphFramework}
-      data:
-        m_Name: InputPort
-        m_PortDataFlowType: 0
-        m_IsFloating: 0
-        m_NodeModel:
-          rid: 8395766555538096442
-        m_Connections: []
-    - rid: 8395766555538096444
-      type: {class: PortModel, ns: Unity.Behavior.GraphFramework, asm: Unity.Behavior.GraphFramework}
-      data:
-        m_Name: OutputPort
-        m_PortDataFlowType: 1
-        m_IsFloating: 0
-        m_NodeModel:
-          rid: 8395766555538096442
-        m_Connections: []
-    - rid: 8395766555538096445
-      type: {class: BehaviorGraphNodeModel/FieldModel, ns: Unity.Behavior, asm: Unity.Behavior.Authoring}
-      data:
-        FieldName: SecondsToWait
-        Type:
-          m_SerializableType: System.Single, mscorlib, Version=4.0.0.0, Culture=neutral,
-            PublicKeyToken=b77a5c561934e089
-        LocalValue:
-          rid: 8395766555538096446
-        LinkedVariable:
-          rid: -2
-    - rid: 8395766555538096446
-      type: {class: 'BlackboardVariable`1[[System.Single, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
-      data:
-        GUID:
-          m_Value0: 0
-          m_Value1: 0
-        Name: 
-        m_Value: 3
-    - rid: 8395766555538096459
-      type: {class: ActionNodeModel, ns: Unity.Behavior, asm: Unity.Behavior.Authoring}
-      data:
-        Position: {x: -218, y: 191}
-        ID:
-          m_Value0: 14053192090443159903
-          m_Value1: 7252073562618602894
-        Parents: []
-        PortModels:
-        - rid: 8395766555538096460
-        - rid: 8395766555538096461
-        NodeType:
-          m_SerializableType: Unity.Behavior.WaitAction, Unity.Behavior, Version=0.0.0.0,
-            Culture=neutral, PublicKeyToken=null
-        NodeTypeID:
-          m_Value0: 7729581452106168333
-          m_Value1: 8820302366443624372
-        m_FieldValues:
-        - rid: 8395766555538096462
-    - rid: 8395766555538096460
-      type: {class: PortModel, ns: Unity.Behavior.GraphFramework, asm: Unity.Behavior.GraphFramework}
-      data:
-        m_Name: InputPort
-        m_PortDataFlowType: 0
-        m_IsFloating: 0
-        m_NodeModel:
-          rid: 8395766555538096459
-        m_Connections: []
-    - rid: 8395766555538096461
-      type: {class: PortModel, ns: Unity.Behavior.GraphFramework, asm: Unity.Behavior.GraphFramework}
-      data:
-        m_Name: OutputPort
-        m_PortDataFlowType: 1
-        m_IsFloating: 0
-        m_NodeModel:
-          rid: 8395766555538096459
-        m_Connections: []
-    - rid: 8395766555538096462
-      type: {class: BehaviorGraphNodeModel/FieldModel, ns: Unity.Behavior, asm: Unity.Behavior.Authoring}
-      data:
-        FieldName: SecondsToWait
-        Type:
-          m_SerializableType: System.Single, mscorlib, Version=4.0.0.0, Culture=neutral,
-            PublicKeyToken=b77a5c561934e089
-        LocalValue:
-          rid: 8395766555538096463
-        LinkedVariable:
-          rid: -2
-    - rid: 8395766555538096463
-      type: {class: 'BlackboardVariable`1[[System.Single, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
-      data:
-        GUID:
-          m_Value0: 0
-          m_Value1: 0
-        Name: 
-        m_Value: 3
 --- !u!114 &1728983290499181076
 MonoBehaviour:
   m_ObjectHideFlags: 1
