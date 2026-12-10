@@ -226,7 +226,7 @@ MonoBehaviour:
   m_SerializedVersion: 1
   m_AgentTypeID: 0
   m_StartPoint: {x: 1.5833588, y: -0.93108964, z: -0.037882328}
-  m_EndPoint: {x: 5.8646564, y: -0.77356386, z: -0.09378052}
+  m_EndPoint: {x: 5.8646564, y: -0.77356386, z: -0.005897999}
   m_StartTransform: {fileID: 0}
   m_EndTransform: {fileID: 0}
   m_Activated: 1
@@ -245,7 +245,7 @@ Transform:
   m_GameObject: {fileID: 83350653}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -2.3032098, y: 0.79999995, z: 2.05}
+  m_LocalPosition: {x: -2.07, y: 0.79999995, z: 2.05}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1002,7 +1002,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5138231371174044853, guid: 9e9c382ba94ea2c4ea95001bcaa868a0, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 16.9
+      value: 17.7
       objectReference: {fileID: 0}
     - target: {fileID: 5138231371174044853, guid: 9e9c382ba94ea2c4ea95001bcaa868a0, type: 3}
       propertyPath: m_LocalPosition.y
@@ -1368,6 +1368,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1187745730}
     m_Modifications:
+    - target: {fileID: 493800325606843877, guid: 9e9c382ba94ea2c4ea95001bcaa868a0, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: e482cdce1dcb72e4b99abbb9636500bd, type: 2}
     - target: {fileID: 1580736727974828513, guid: 9e9c382ba94ea2c4ea95001bcaa868a0, type: 3}
       propertyPath: m_NavMeshData
       value: 
@@ -1390,11 +1394,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5138231371174044853, guid: 9e9c382ba94ea2c4ea95001bcaa868a0, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 8.36
+      value: 8.84
       objectReference: {fileID: 0}
     - target: {fileID: 5138231371174044853, guid: 9e9c382ba94ea2c4ea95001bcaa868a0, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.209
+      value: 0.197
       objectReference: {fileID: 0}
     - target: {fileID: 5138231371174044853, guid: 9e9c382ba94ea2c4ea95001bcaa868a0, type: 3}
       propertyPath: m_LocalPosition.z
@@ -1439,7 +1443,7 @@ PrefabInstance:
     - target: {fileID: 5659520603142941959, guid: 9e9c382ba94ea2c4ea95001bcaa868a0, type: 3}
       propertyPath: m_NavMeshData
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 23800000, guid: 3e71df13bbaa00541ba61f47e6bfe83a, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -2050,7 +2054,7 @@ Transform:
   m_GameObject: {fileID: 1298756308}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -2.3032098, y: 0.79999995, z: -7.19}
+  m_LocalPosition: {x: -2.0700002, y: 0.79999995, z: -7.19}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -2071,7 +2075,7 @@ MonoBehaviour:
   m_SerializedVersion: 1
   m_AgentTypeID: 0
   m_StartPoint: {x: 1.5833588, y: -0.93108964, z: 0.016257286}
-  m_EndPoint: {x: 5.8646564, y: -0.77356386, z: -0.020700455}
+  m_EndPoint: {x: 5.8646564, y: -0.77356386, z: 0.023239136}
   m_StartTransform: {fileID: 0}
   m_EndTransform: {fileID: 0}
   m_Activated: 1
